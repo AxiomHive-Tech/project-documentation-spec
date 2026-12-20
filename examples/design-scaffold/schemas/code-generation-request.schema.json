@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Code generation request",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "step_ref",
+    "requirement_refs",
+    "approval_status",
+    "gate_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "step_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requirement_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "approval_status": {
+      "enum": ["pending", "approved", "rejected"]
+    },
+    "approval_record_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gate_status": {
+      "enum": ["pending_definition", "blocked", "approved"]
+    }
+  }
+}

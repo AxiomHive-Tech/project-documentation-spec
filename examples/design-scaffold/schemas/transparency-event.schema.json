@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Transparency event",
+  "description": "A field-limited event envelope; values must also be reviewed for personal data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event_ref", "event_type", "record_ref", "record_digest"],
+  "properties": {
+    "event_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_digest": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp_evidence_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
