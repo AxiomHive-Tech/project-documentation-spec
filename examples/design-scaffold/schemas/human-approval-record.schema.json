@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Human approval record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["approval_ref", "step_ref", "decision", "decided_at", "approver_role"],
+  "properties": {
+    "approval_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "step_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision": {
+      "enum": ["approved", "rejected"]
+    },
+    "decided_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "approver_role": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

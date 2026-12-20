@@ -9,6 +9,7 @@ The repository contains a workflow contract, a YAML example, a JavaScript valida
 - [`SPECIFICATION.md`](SPECIFICATION.md) — scope, module sequence, validation limits, policy handling, and GitHub route requirements.
 - [`schemas/workflow.schema.json`](schemas/workflow.schema.json) — JSON Schema Draft 2020-12 workflow contract.
 - [`examples/research-verification.yml`](examples/research-verification.yml) — configured workflow example for the repository.
+- [`examples/design-scaffold/README.md`](examples/design-scaffold/README.md) — spec-first transparency and approval-gate design scaffold.
 - [`src/validate-workflow.mjs`](src/validate-workflow.mjs) — YAML parser, schema validator, source-host verification, and module dependency checks.
 - [`docs/modular-architecture.md`](docs/modular-architecture.md) — module inputs and outputs, evidence records, execution sequence, and credential boundaries.
 - [`docs/standards-basis.md`](docs/standards-basis.md) — cited standards, package, and GitHub API sources with applicability limits.

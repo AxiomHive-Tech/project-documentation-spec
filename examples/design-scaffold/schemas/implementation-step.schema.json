@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Implementation or automation step",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "action",
+    "method",
+    "objective",
+    "approval_required",
+    "approval_status",
+    "threshold_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approval_required": {
+      "const": true
+    },
+    "approval_status": {
+      "enum": ["pending", "approved", "rejected"]
+    },
+    "approval_record_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "threshold_status": {
+      "enum": ["provided", "pending"]
+    },
+    "acceptance_scenarios": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
